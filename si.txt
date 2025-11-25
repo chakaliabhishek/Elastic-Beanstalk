@@ -1,0 +1,44 @@
+1. Background & Education:
+
+Hello, my name is Chakali Abhishek, and I'm from Hyderabad.
+I completed my Diploma in Electronics and Communication Engineering in 2019, and later pursued my B.Tech in ECE, graduating in 2022 from JNTU Hyderabad.
+
+2. Early Work Experience (Non-IT Roles):
+
+During my B.Tech, I worked as an Operations Executive at Conneqt Business Solutions in 2020.
+It was a client-facing role, where I handled daily support for Airtel Payments Bank users. I resolved issues related to KYC updates, wallet blocking, cash loading errors, Fastag queries, MPIN resets, and other mobile banking concerns. I managed this while pursuing my studies, and it helped me develop strong communication skills and patience under pressure.
+
+After completing my degree in 2022, I joined Reliance General Insurance as a Telesales Executive. My primary responsibility was handling four-wheeler insurance renewals for existing customers. We had to prepare and share updated policy quotations as per the latest market value.
+I consistently met and exceeded my monthly targets, processing 130–150+ successful renewals per month, and maintained high CRM accuracy. I worked here for around 1.5 years and gained confidence in customer engagement and working in fast-paced environments.
+
+3. DevOps Training & Skill Development:
+
+After that, I decided to pursue my real interest in DevOps and Cloud technologies. I enrolled in a DevOps course at Front Line Media, where I learned tools such as:
+
+Linux, Git, Docker, Kubernetes, Jenkins, Terraform, and AWS
+
+CI/CD pipelines and monitoring tools like Prometheus, Grafana, and the ELK stack
+
+I practiced extensively on my local system, and used free-tier AWS credits to build real-time infrastructure and simulate production-like environments.
+
+4. Internship Experience – PearlThoughts (Dec 2024 – Feb 2025):
+
+To gain hands-on experience, I got selected as a DevOps Intern at PearlThoughts, which turned out to be a major learning milestone for me.
+
+I worked on deploying an open-source e-commerce backend called Medusa on AWS ECS using Terraform. I provisioned infrastructure including IAM roles, VPCs, ECS clusters, subnets, and an RDS PostgreSQL database.
+
+One key challenge I faced was that PostgreSQL was losing data after container restarts. After debugging, I realized persistent storage wasn’t properly configured. I fixed this by attaching EBS volumes via Terraform, and mounted them correctly in the task definitions — which resolved the issue completely.
+
+I also contributed to building a full CI/CD pipeline using Jenkins, integrating tools like SonarQube for static analysis, and adding SAST/DAST tools for security scanning. We even experimented with GitHub Actions in another project to automate deployments from code push to production.
+
+In another major task, I helped migrate several microservices from Docker Swarm to Amazon EKS. I managed these deployments using Helm charts, allowing version control and seamless rollbacks. For observability, I set up Prometheus and Grafana, and deployed the ELK Stack for centralized logging. This significantly improved our incident detection and response time.
+
+5. Soft Skills & Work Ethic:
+
+On the soft skills side, I’d describe myself as a fast learner, self-motivated, and highly adaptable. My earlier sales and operations experience taught me how to communicate clearly, remain calm under pressure, and take full responsibility for my tasks. I also believe in continuous learning and hands-on practice.
+
+6. Career Goals:
+
+My short-term goal is to join a DevOps team where I can keep learning from experienced engineers and contribute actively to real-world projects.
+
+My long-term goal is to become a DevOps or Cloud Architect, where I can design scalable cloud systems, drive automation, and mentor new engineers entering this field.
